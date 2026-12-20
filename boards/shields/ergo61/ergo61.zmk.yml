@@ -1,0 +1,14 @@
+file_format: "1"
+id: ergo61
+name: Ergo61
+type: shield
+url: https://github.com/
+requires: [pro_micro]
+exposes: []
+features:
+  - keys
+  - pointer
+  - studio
+siblings:
+  - ergo61_left
+  - ergo61_right

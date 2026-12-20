@@ -1,0 +1,26 @@
+if SHIELD_ERGO61_RIGHT
+
+# Nome com menos de 16 caracteres
+config ZMK_KEYBOARD_NAME
+	default "ergo61"
+
+# A metade do trackball é a central: o sensor fala direto com o computador
+# e o ZMK Studio roda por ela.
+config ZMK_SPLIT_ROLE_CENTRAL
+	default y
+
+# O PMW3610 usa SPI
+config SPI
+	default y
+
+endif
+
+if SHIELD_ERGO61_LEFT || SHIELD_ERGO61_RIGHT
+
+config ZMK_SPLIT
+	default y
+
+config ZMK_POINTING
+	default y
+
+endif

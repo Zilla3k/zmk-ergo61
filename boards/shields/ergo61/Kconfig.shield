@@ -1,0 +1,5 @@
+config SHIELD_ERGO61_LEFT
+	def_bool $(shields_list_contains,ergo61_left)
+
+config SHIELD_ERGO61_RIGHT
+	def_bool $(shields_list_contains,ergo61_right)
