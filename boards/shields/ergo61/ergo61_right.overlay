@@ -73,9 +73,9 @@
         cpi = <600>;
 
         /* Se os eixos saírem trocados ou invertidos, descomente: */
-        // swap-xy;
-        // invert-x;
-        // invert-y;
+        swap-xy;
+        invert-x;
+        invert-y;
 
         evt-type = <INPUT_EV_REL>;
         x-input-code = <INPUT_REL_X>;
